@@ -3,6 +3,7 @@
 * Gemini-3.5-flash对于风格的模仿把握要强于Deepseek-v4-flash
 * Deepseek-v4-flash上下文衔接更好
 * 篇幅过长，还是会一些出现人名错乱、情节错乱的问题
+* 部分场景切换错乱
 
 
 ## 示例作品
